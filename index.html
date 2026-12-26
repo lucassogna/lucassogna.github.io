@@ -11,13 +11,34 @@ canvas{display:block;width:100%;aspect-ratio:1.37}figcaption{justify-content:spa
 @media(max-width:750px){body{padding:0 5vw}header{flex-wrap:wrap;gap:10px;padding:14px 0}nav{gap:16px;font-size:14px}main,.grid,.split{display:block}main{padding:42px 0 32px}h1{font-size:20vw;margin:21px 0 26px}figure{margin-top:18px}figcaption,small,.mono{font-size:12px}section{padding:25px 0 32px}.grid article{margin:20px 0}.grid small{margin-bottom:10px}summary{grid-template-columns:1fr 22px;font-size:18px;gap:7px}summary>*{grid-column:1}summary:after{grid-column:2;grid-row:1}summary small,details p{padding:0;margin-left:0}.filters{gap:12px}.lab{padding:25px}footer{gap:12px}}
 @media(max-width:370px){nav{gap:9px;font-size:13px}figcaption span{display:none}} main{display:flex;justify-content:space-between;gap:18px;padding:27px 0;font-size:16px;flex-wrap:wrap}main a{font-size:15px}header>a{font-size:19px}
 @media(max-width:750px){main{flex-direction:column;align-items:flex-start;gap:10px;padding:21px 0}main div{font-size:14px}}
-.lab .mac-download{display:inline-flex;align-items:center;padding:10px 16px;border-radius:22px;background:#ffccd7;color:#19191f;font:600 14px/1.3 system-ui;text-decoration:none}.lab .mac-download:hover{background:white}#patent{padding:22px 0}#patent h2,#patent p{font-size:16px;line-height:1.5;letter-spacing:normal;margin:0}#patent h2{font-weight:600}nav{flex-wrap:wrap}header{flex-wrap:wrap;row-gap:14px}@media(max-width:550px){nav{width:100%;justify-content:space-between;font-size:clamp(11px,3.35vw,14px);gap:4px}nav a{white-space:nowrap}}@media(max-width:750px){section.split{display:block}}</style>
+.lab .mac-download{display:inline-flex;align-items:center;padding:10px 16px;border-radius:22px;background:#ffccd7;color:#19191f;font:600 14px/1.3 system-ui;text-decoration:none}.lab .mac-download:hover{background:white}#patent{padding:22px 0}#patent h2,#patent p{font-size:16px;line-height:1.5;letter-spacing:normal;margin:0}#patent h2{font-weight:600}nav{flex-wrap:wrap}header{flex-wrap:wrap;row-gap:14px}@media(max-width:550px){nav{width:100%;justify-content:space-between;font-size:clamp(11px,3.35vw,14px);gap:4px}nav a{white-space:nowrap}}@media(max-width:750px){section.split{display:block}}
+#research{padding:32px 0 42px}
+#research p{max-width:64ch;text-wrap:pretty}
+.degrees{list-style:none;padding:0;margin:32px 0 0;display:grid;grid-template-columns:30% 44% 26%}
+.degrees li{position:relative;padding:20px 20px 0 0;font:13px/1.5 Menlo,monospace;text-transform:uppercase;color:#5d5c56}
+.degrees li:before,.degrees li:not(:last-child):after{content:"";position:absolute;left:0;top:0;background:var(--ink);width:9px;height:9px;border-radius:50%}
+.degrees li:not(:last-child):after{left:9px;top:4px;width:calc(100% - 9px);height:1px;background:var(--line);border-radius:0}
+.degrees li:last-child:before{background:var(--red);box-shadow:0 0 0 5px #c43a2018}
+.degrees li:last-child,.degrees li:last-child time{color:var(--red)}
+.degrees strong{display:block;color:var(--ink);text-transform:none;font:500 clamp(18px,1.55vw,25px)/1.22 "Helvetica Neue",Arial,sans-serif;letter-spacing:-.025em;margin-top:6px;max-width:30ch;text-wrap:balance}
+@media(max-width:800px){
+.degrees{display:block}
+.degrees li{padding:0 0 26px 26px}
+.degrees li:last-child{padding-bottom:0}
+.degrees li:before{top:5px}
+.degrees li:not(:last-child):after{left:4px;top:14px;width:1px;height:calc(100% - 9px)}
+}
+</style>
 <header><a href="#"><svg viewBox="0 0 48 30" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M1 15Q12 -12 24 15T47 15M1 15Q12 42 24 15T47 15M1 15H47"/></svg> Luca Assogna</a><nav><a href="#research">Research</a><a href="#papers">Publications</a><a href="#patent">Patent</a><a href="#about">About</a><a href="#lab">After Hours</a></nav></header>
 <main><div class="mono"><b>●</b> &nbsp; ULTRAFAST OPTICS</div><div>PhD student · University of L’Aquila, Italy<br>Visiting PhD student · ATTO-X, DESY</div><a class="underline" href="https://www.linkedin.com/in/luca-assogna-a2250714a/">LinkedIn ↗</a></main>
-<section id="research" class="split"><h2>Research interests</h2><div>
-<p>Nonlinear optics and chirality</p>
-<p>I’m an experimental physicist with a background in theoretical physics. I hold a master’s degree in Condensed Matter Physics and Nanotechnologies.</p>
-</div></section>
+<section id="research" aria-label="Research and education">
+<p>I’m an experimental physicist with a background in theoretical physics. My research focuses on nonlinear optics and chirality.</p>
+<ol class="degrees" aria-label="Education at the University of L’Aquila">
+<li><time datetime="2022-10">Oct 2022</time><strong>BSc in Physics</strong></li>
+<li><time datetime="2024-07">Jul 2024</time><strong>MSc in Condensed Matter Physics and Nanotechnologies</strong></li>
+<li aria-current="step"><time datetime="2024-11">Nov 2024</time> – Present<strong>PhD in Physics</strong></li>
+</ol>
+</section>
 <section id="papers"><h2>Publications</h2><div class="filters"></div><div id="list"></div></section>
 <section id="patent" class="split"><h2>Patent</h2><p>Measuring enantiomeric imbalance · European patent application · Co-inventor</p></section>
 <section id="about" class="split"><h2>About</h2><div><p>I’m a PhD student in the Department of Physical and Chemical Sciences at the University of L’Aquila, Italy. In September 2026 I joined the ATTO-X group at DESY in Hamburg as a visiting PhD student.</p><p>My bachelor’s work focused on XUV plasmonic waveguides. For my master’s thesis, I built an experimental setup for transient grating spectroscopy. At FERMI, I took part in beamtime campaigns on aluminium in 2022 and on magnesium and silicon in 2024.</p>
